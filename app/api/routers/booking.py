@@ -21,7 +21,7 @@ from app.models.user import User
 from app.utils.security import get_current_user
 
 
-router = APIRouter(prefix='/api/booking', tags=['Booking'])
+router = APIRouter(prefix='/api/bookings', tags=['Booking'])
 
 
 DbSession = Annotated[AsyncSession, Depends(get_db)]
